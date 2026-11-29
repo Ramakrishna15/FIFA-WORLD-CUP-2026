@@ -199,6 +199,7 @@
 // Gallagher 2030 WC engine | England's 29-year-old midfielder drives 2030 WC campaign
 // Rashford 2030 WC redemption | England's 32-year-old forward eyes WC glory in 2030
 // Maguire 2030 WC veteran | England's 37-year-old defender likely retired before 2030 WC
+// Konsa 2030 WC wall | England's 32-year-old centre-back set to anchor 2030 WC defence
 // Navigation
 const pages = document.querySelectorAll('.page');
 const navBtns = document.querySelectorAll('.nav-btn');
