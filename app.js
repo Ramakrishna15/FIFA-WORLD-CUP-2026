@@ -201,6 +201,7 @@
 // Maguire 2030 WC veteran | England's 37-year-old defender likely retired before 2030 WC
 // Konsa 2030 WC wall | England's 32-year-old centre-back set to anchor 2030 WC defence
 // Pickford 2030 WC keeper | England's 36-year-old may still guard goal at 2030 WC
+// Raya 2030 WC gloves | Spain's 34-year-old keeper targets 2030 WC clean sheets
 // Navigation
 const pages = document.querySelectorAll('.page');
 const navBtns = document.querySelectorAll('.nav-btn');
