@@ -204,6 +204,7 @@
 // Raya 2030 WC gloves | Spain's 34-year-old keeper targets 2030 WC clean sheets
 // Alisson 2030 WC legend | Brazil's 37-year-old keeper may retire before 2030 WC
 // Courtois 2030 WC wall | Belgium's 38-year-old shot-stopper nears career end by 2030
+// Maignan 2030 WC keeper | France's 34-year-old No.1 targets WC glory in 2030
 // Navigation
 const pages = document.querySelectorAll('.page');
 const navBtns = document.querySelectorAll('.nav-btn');
