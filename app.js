@@ -207,6 +207,7 @@
 // Maignan 2030 WC keeper | France's 34-year-old No.1 targets WC glory in 2030
 // ter Stegen 2030 WC gloves | Germany's 38-year-old keeper may retire before 2030 WC
 // Flekken 2030 WC keeper | Germany's 36-year-old shot-stopper competes for 2030 WC spot
+// Ederson 2030 WC gloves | Brazil's 36-year-old keeper nears end of international career
 // Navigation
 const pages = document.querySelectorAll('.page');
 const navBtns = document.querySelectorAll('.nav-btn');
