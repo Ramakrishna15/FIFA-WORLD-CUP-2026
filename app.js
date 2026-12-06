@@ -211,6 +211,7 @@
 // Oblak 2030 WC keeper | Slovenia's 37-year-old shot-stopper eyes final WC appearance
 // Lloris 2030 WC retirement | France's 43-year-old legend long retired before 2030 WC
 // Neuer 2030 WC icon | Germany's 44-year-old retired long before 2030 WC
+// Szczesny 2030 WC keeper | Poland's 40-year-old likely retired before 2030 WC
 // Navigation
 const pages = document.querySelectorAll('.page');
 const navBtns = document.querySelectorAll('.nav-btn');
