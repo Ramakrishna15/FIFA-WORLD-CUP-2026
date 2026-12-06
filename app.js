@@ -210,6 +210,7 @@
 // Ederson 2030 WC gloves | Brazil's 36-year-old keeper nears end of international career
 // Oblak 2030 WC keeper | Slovenia's 37-year-old shot-stopper eyes final WC appearance
 // Lloris 2030 WC retirement | France's 43-year-old legend long retired before 2030 WC
+// Neuer 2030 WC icon | Germany's 44-year-old retired long before 2030 WC
 // Navigation
 const pages = document.querySelectorAll('.page');
 const navBtns = document.querySelectorAll('.nav-btn');
