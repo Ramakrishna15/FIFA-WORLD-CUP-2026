@@ -212,6 +212,7 @@
 // Lloris 2030 WC retirement | France's 43-year-old legend long retired before 2030 WC
 // Neuer 2030 WC icon | Germany's 44-year-old retired long before 2030 WC
 // Szczesny 2030 WC keeper | Poland's 40-year-old likely retired before 2030 WC
+// Onana 2030 WC gloves | Cameroon's 34-year-old keeper targets WC glory in 2030
 // Navigation
 const pages = document.querySelectorAll('.page');
 const navBtns = document.querySelectorAll('.nav-btn');
