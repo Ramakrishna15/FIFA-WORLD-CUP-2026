@@ -214,6 +214,7 @@
 // Szczesny 2030 WC keeper | Poland's 40-year-old likely retired before 2030 WC
 // Onana 2030 WC gloves | Cameroon's 34-year-old keeper targets WC glory in 2030
 // Mendy 2030 WC keeper | Senegal's 38-year-old may pass torch before 2030 WC
+// Martinez 2030 WC gloves | Argentina's 37-year-old keeper may retire before 2030 WC
 // Navigation
 const pages = document.querySelectorAll('.page');
 const navBtns = document.querySelectorAll('.nav-btn');
