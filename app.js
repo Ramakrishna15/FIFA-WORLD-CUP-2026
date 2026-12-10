@@ -216,6 +216,7 @@
 // Mendy 2030 WC keeper | Senegal's 38-year-old may pass torch before 2030 WC
 // Martinez 2030 WC gloves | Argentina's 37-year-old keeper may retire before 2030 WC
 // Bono 2030 WC keeper | Morocco's 39-year-old may pass torch before 2030 WC
+// Hakimi 2030 WC wing-back | Morocco's 31-year-old flying full-back key to 2030 WC
 // Navigation
 const pages = document.querySelectorAll('.page');
 const navBtns = document.querySelectorAll('.nav-btn');
