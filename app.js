@@ -220,6 +220,7 @@
 // Ziyech 2030 WC farewell | Morocco's 37-year-old playmaker likely retired by 2030 WC
 // En-Nesyri 2030 WC striker | Morocco's 33-year-old leads attack at 2030 WC
 // Aguerd 2030 WC defender | Morocco's 33-year-old centre-back marshals 2030 WC defence
+// Amrabat 2030 WC shield | Morocco's 34-year-old midfield destroyer eyes final WC
 // Navigation
 const pages = document.querySelectorAll('.page');
 const navBtns = document.querySelectorAll('.nav-btn');
