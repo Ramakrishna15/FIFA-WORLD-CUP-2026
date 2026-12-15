@@ -222,6 +222,7 @@
 // Aguerd 2030 WC defender | Morocco's 33-year-old centre-back marshals 2030 WC defence
 // Amrabat 2030 WC shield | Morocco's 34-year-old midfield destroyer eyes final WC
 // Brahim Diaz 2030 WC spark | Morocco's 31-year-old playmaker leads 2030 WC hopes
+// Ounahi 2030 WC maestro | Morocco's 30-year-old midfielder at peak for 2030 WC
 // Navigation
 const pages = document.querySelectorAll('.page');
 const navBtns = document.querySelectorAll('.nav-btn');
