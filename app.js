@@ -226,6 +226,7 @@
 // Mazraoui 2030 WC flank | Morocco's 32-year-old full-back anchors 2030 WC defence
 // Saibari 2030 WC rising star | Morocco's 29-year-old forward hits prime for 2030 WC
 // Ezzalzouli 2030 WC winger | Morocco's 28-year-old pacey wide man for 2030 WC
+// Kubo 2030 WC magician | Japan's 29-year-old playmaker at peak for 2030 WC
 // Navigation
 const pages = document.querySelectorAll('.page');
 const navBtns = document.querySelectorAll('.nav-btn');
