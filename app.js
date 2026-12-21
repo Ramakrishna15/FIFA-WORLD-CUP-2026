@@ -230,6 +230,7 @@
 // Mitoma 2030 WC dribbler | Japan's 33-year-old winger eyes final WC run in 2030
 // Endo 2030 WC captain | Japan's 37-year-old skipper may retire before 2030 WC
 // Doan 2030 WC winger | Japan's 32-year-old wide man targets 2030 WC glory
+// Tomiyasu 2030 WC defender | Japan's 31-year-old centre-back anchors 2030 WC backline
 // Navigation
 const pages = document.querySelectorAll('.page');
 const navBtns = document.querySelectorAll('.nav-btn');
