@@ -233,6 +233,7 @@
 // Tomiyasu 2030 WC defender | Japan's 31-year-old centre-back anchors 2030 WC backline
 // Minamino 2030 WC veteran | Japan's 35-year-old forward may bow out before 2030 WC
 // Son 2030 WC farewell | South Korea's 38-year-old captain likely retired by 2030 WC
+// Lee Kang-in 2030 WC leader | South Korea's 29-year-old playmaker leads 2030 WC bid
 // Navigation
 const pages = document.querySelectorAll('.page');
 const navBtns = document.querySelectorAll('.nav-btn');
