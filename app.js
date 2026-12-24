@@ -235,6 +235,7 @@
 // Son 2030 WC farewell | South Korea's 38-year-old captain likely retired by 2030 WC
 // Lee Kang-in 2030 WC leader | South Korea's 29-year-old playmaker leads 2030 WC bid
 // Kim Min-jae 2030 WC wall | South Korea's 33-year-old centre-back anchors 2030 WC defence
+// Hwang Hee-chan 2030 WC striker | South Korea's 34-year-old forward eyes final WC
 // Navigation
 const pages = document.querySelectorAll('.page');
 const navBtns = document.querySelectorAll('.nav-btn');
