@@ -237,6 +237,7 @@
 // Kim Min-jae 2030 WC wall | South Korea's 33-year-old centre-back anchors 2030 WC defence
 // Hwang Hee-chan 2030 WC striker | South Korea's 34-year-old forward eyes final WC
 // Taremi 2030 WC veteran | Iran's 38-year-old striker likely retired before 2030 WC
+// Al-Dawsari 2030 WC icon | Saudi Arabia's 38-year-old winger nears end of career
 // Navigation
 const pages = document.querySelectorAll('.page');
 const navBtns = document.querySelectorAll('.nav-btn');
