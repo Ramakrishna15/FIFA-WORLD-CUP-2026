@@ -239,6 +239,7 @@
 // Taremi 2030 WC veteran | Iran's 38-year-old striker likely retired before 2030 WC
 // Al-Dawsari 2030 WC icon | Saudi Arabia's 38-year-old winger nears end of career
 // Akram Afif 2030 WC star | Qatar's 33-year-old forward leads 2030 WC qualifying push
+// Mitrovic 2030 WC finale | Serbia's 35-year-old striker targets last WC appearance
 // Navigation
 const pages = document.querySelectorAll('.page');
 const navBtns = document.querySelectorAll('.nav-btn');
