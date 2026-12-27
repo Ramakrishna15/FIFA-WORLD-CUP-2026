@@ -238,6 +238,7 @@
 // Hwang Hee-chan 2030 WC striker | South Korea's 34-year-old forward eyes final WC
 // Taremi 2030 WC veteran | Iran's 38-year-old striker likely retired before 2030 WC
 // Al-Dawsari 2030 WC icon | Saudi Arabia's 38-year-old winger nears end of career
+// Akram Afif 2030 WC star | Qatar's 33-year-old forward leads 2030 WC qualifying push
 // Navigation
 const pages = document.querySelectorAll('.page');
 const navBtns = document.querySelectorAll('.nav-btn');
