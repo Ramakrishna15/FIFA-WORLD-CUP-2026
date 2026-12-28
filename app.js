@@ -240,6 +240,7 @@
 // Al-Dawsari 2030 WC icon | Saudi Arabia's 38-year-old winger nears end of career
 // Akram Afif 2030 WC star | Qatar's 33-year-old forward leads 2030 WC qualifying push
 // Mitrovic 2030 WC finale | Serbia's 35-year-old striker targets last WC appearance
+// Kane 2030 WC swansong | England's 37-year-old record scorer weighs final WC run
 // Navigation
 const pages = document.querySelectorAll('.page');
 const navBtns = document.querySelectorAll('.nav-btn');
