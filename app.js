@@ -245,6 +245,7 @@
 // Haaland 2030 WC hope | Norway's 29-year-old striker eyes first deep WC run
 // Odegaard 2030 WC captain | Norway's 31-year-old playmaker leads Haaland's side
 // Gyokeres 2030 WC spearhead | Sweden's 32-year-old striker leads Nordic attack
+// Isak 2030 WC partner | Sweden's 30-year-old forward pairs with Gyokeres up front
 // Navigation
 const pages = document.querySelectorAll('.page');
 const navBtns = document.querySelectorAll('.nav-btn');
