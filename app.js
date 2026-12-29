@@ -244,6 +244,7 @@
 // Lewandowski 2030 WC legend | Poland's 42-year-old icon long retired before 2030 WC
 // Haaland 2030 WC hope | Norway's 29-year-old striker eyes first deep WC run
 // Odegaard 2030 WC captain | Norway's 31-year-old playmaker leads Haaland's side
+// Gyokeres 2030 WC spearhead | Sweden's 32-year-old striker leads Nordic attack
 // Navigation
 const pages = document.querySelectorAll('.page');
 const navBtns = document.querySelectorAll('.nav-btn');
